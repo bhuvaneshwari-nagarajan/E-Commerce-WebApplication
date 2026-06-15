@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCart | Enterprise Architecture Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">DevStore.io</a>
+        <div class="cart-icon-wrapper" id="cart-trigger">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="shop-hero">
+        <h1>Gear Up, <span>Developer</span></h1>
+        <p>Premium architectural setups, custom peripherals, and cloud credits engineered for production speed.</p>
+    </section>
+
+    <main class="catalog-container">
+        <div id="catalog-status" class="status-message">Initializing secure connection to product registry...</div>
+        <div class="product-grid" id="product-catalog-target"></div>
+    </main>
+
+    <div class="cart-sidebar" id="cart-sidebar-drawer">
+        <div class="cart-header">
+            <h2>Your Cart Blueprint</h2>
+            <i class="fa-solid fa-xmark close-cart-btn" id="cart-close-trigger"></i>
+        </div>
+        
+        <div class="cart-items-wrapper" id="cart-items-target">
+            </div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Aggregate Total:</span>
+                <span id="cart-total-cost">₹0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkout-proc-btn">Initialize Checkout</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
