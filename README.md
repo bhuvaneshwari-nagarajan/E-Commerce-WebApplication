@@ -1,3 +1,13 @@
+##LIVE DEMO
+https://amazon-e-commerce-application.netlify.app/
+
+##Technologies Used
+-Html
+-css
+-javascript
+
+
+
 # Amazon.in - Ultimate Developer Store (Dark Mode) 🚀🛒
 
 A production-ready, ultra-fast frontend e-commerce web application meticulously designed around **Amazon's signature dark mode UI architecture**. Engineered explicitly for software developers, system architects, and tech enthusiasts, this application showcases modern client-side features without traditional server dependencies.
