@@ -1,5 +1,3 @@
-##LIVE DEMO
-https://amazon-e-commerce-application.netlify.app/
 
 ##Technologies Used
 -Html
